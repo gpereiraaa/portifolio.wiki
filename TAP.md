@@ -17,7 +17,7 @@
       <td>Gustavo Pereira(<a target="blank" href="https://github.com/gpereiraaa/">gpereiraaa</a>)</td>
       <td>Criação documento no github/docs</td>
       <td>
-      0.1  
+      1.0  
       </td>
     </tr>
   </tbody>
@@ -28,9 +28,8 @@
 # 1. Resumo Executivo
 - Definição do projeto (visão, objetivos, escopo e entregáveis);
 - Organização do projeto (usuários, stakeholders, papéis, responsabilidades);
-- Planejamento do projeto (abordagem, cronograma, planejamento de recursos, financeiro e de qualidade);
-- Considerações do projeto (riscos, suposições e restrições);
-- Referências.
+- Planejamento do projeto (abordagem, planejamento de recursos);
+- Considerações do projeto (riscos e restrições).
 
 ---
 
@@ -129,7 +128,7 @@ Custo total do projeto = R$ 274,64
 | Atrasos por dificuldades | Baixa | Média| Atraso inicial em entregas do codigo do site e design por dificuldades com as tecnologias utilizadas |
 
 
-## 5.3 Restrições
+## 5.2 Restrições
 - A quantidade de pessoas participantes no projeto não será aumentada até final dos desafios do projeto;
 - Restrição de custo com desenvolvimento;
 
