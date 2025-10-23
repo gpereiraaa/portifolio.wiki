@@ -117,6 +117,15 @@ Total de 8 horas trabalhadas no projeto
 
 Custo total do projeto = R$ 274,64
 
+## 4.3 Marcos
+
+| Marcos| Previsão |
+| :--: | :-------- |
+| Entrega da TAP | Entrega dia: 23/10/2025 |
+| Entrega do design | Entrega dia: 23/10/2025 |
+| Entrega do site| Entrega dia: 30/10/2025 |
+| Deploy no GitHub Pages | Entrega dia: 30/10/2025 |
+
 ---
 
 # 5. Considerações do Projeto
